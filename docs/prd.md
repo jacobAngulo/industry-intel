@@ -101,7 +101,6 @@ The app does not record page views or the number of active readers.
 - **A2.** Only an administrator can change the API keys or delete a feed. The app never shows a saved key again. (§4.9)
 - **A3.** An activity page shows who changed the sources, the feeds, and the shared settings. (§4.10)
 - **A4.** A status page shows the worker, the queues, the model, the use of the day, and the sources with errors. (§4.10)
-- **A5.** Each page has a "Send feedback" button that adds a ticket to the project backlog.
 
 ### Quality
 

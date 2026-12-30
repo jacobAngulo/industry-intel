@@ -127,21 +127,3 @@ name        = "DATABASE_PATH"
 secret      = false
 required    = true
 description = "Set by the unit file, not .env."
-
-[[config.keys]]
-name        = "TICKET_BOARD_INTAKE_TOKEN"
-secret      = true
-required    = false
-description = "Project-scoped Ticket Board intake credential used only by the Send feedback Server Action."
-
-[[config.keys]]
-name        = "TICKET_BOARD_URL"
-secret      = false
-required    = false
-description = "Loopback Ticket Board origin; defaults to http://127.0.0.1:8040."
-
-[[config.keys]]
-name        = "TICKET_BOARD_PROJECT_SLUG"
-secret      = false
-required    = false
-description = "Ticket Board destination project; defaults to industry-intel."
